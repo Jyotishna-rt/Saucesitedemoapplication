@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite"><test verbose="2" preserve-order="true" name="C:/Users/Jyotishna/IdeaProjects/sauceDemo/pom.xml">
+    <classes>
+        <class name="testcases.logintestcase">
+            <methods>
+                <include name="login"/>
+                <include name="addcart"/>
+                <include name="shoppingcart"/>
+                <include name="paymentcart"/>
+                <include name="aboutcart"/>
+            </methods>
+
+        </class>
+    </classes>
+
+</test>
+</suite>
